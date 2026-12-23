@@ -1,0 +1,43 @@
+PROPRIETARY SOFTWARE LICENSE — ALL RIGHTS RESERVED
+
+Copyright (c) 2026 FocusNotes. All rights reserved.
+
+This software, including its source code, compiled binaries, installers,
+assets, documentation, and associated backend tooling (collectively, the
+"Software"), is the confidential and proprietary property of FocusNotes.
+
+1. NO COPYING OR REDISTRIBUTION
+   You may NOT copy, clone, fork, modify, merge, publish, distribute,
+   sublicense, sell, rent, lease, mirror, or re-upload (including pushing
+   to any public or private Git repository, file host, or package registry)
+   any portion of the Software without prior written permission from
+   FocusNotes.
+
+2. LICENSED USE ONLY
+   If you have received a valid, unexpired license key issued by
+   FocusNotes, you are granted a limited, non-exclusive, non-transferable,
+   revocable license to install and run the official compiled binary of
+   the Software on the number of authorized devices associated with your
+   license key, strictly until the license expiration date.
+
+3. RESTRICTIONS
+   You may NOT:
+   - Share, resell, or transfer your license key to any third party.
+   - Bypass, disable, tamper with, or circumvent license verification,
+     expiration enforcement, device binding, or clock-integrity checks.
+   - Reverse engineer, decompile, disassemble, or extract source code from
+     the Software except to the extent expressly permitted by applicable law.
+
+4. EXPIRATION AND REVOCATION
+   FocusNotes reserves the right to expire, suspend, or revoke any license
+   key upon reaching its expiration date or in the event of a breach of
+   this License. Upon expiration or revocation, all rights to use the
+   Software immediately cease (local History export remains accessible so
+   you can retain your own notes).
+
+5. NO WARRANTY & LIMITATION OF LIABILITY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+   OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
+   IN NO EVENT SHALL FOCUSNOTES BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+   LIABILITY ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE.
