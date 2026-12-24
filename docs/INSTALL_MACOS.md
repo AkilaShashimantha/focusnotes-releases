@@ -1,9 +1,9 @@
 # FocusNotes — macOS Installation Guide (Apple Silicon `arm64`)
 
 ## 1. Download
-Download either package from [GitHub Releases](https://github.com/AkilaShashimantha/focusnotes-releases/releases/tag/v1.0.0):
-- **Recommended:** [FocusNotes-1.0.0-arm64.dmg](https://github.com/AkilaShashimantha/focusnotes-releases/releases/download/v1.0.0/FocusNotes-1.0.0-arm64.dmg)
-- **Portable archive:** [FocusNotes-1.0.0-arm64-mac.zip](https://github.com/AkilaShashimantha/focusnotes-releases/releases/download/v1.0.0/FocusNotes-1.0.0-arm64-mac.zip)
+Download either package from [GitHub Releases](https://github.com/AkilaShashimantha/focusnotes-releases/releases/tag/v1.1.0):
+- **Recommended:** [FocusNotes-1.1.0-arm64.dmg](https://github.com/AkilaShashimantha/focusnotes-releases/releases/download/v1.1.0/FocusNotes-1.1.0-arm64.dmg)
+- **Portable archive:** [FocusNotes-1.1.0-arm64-mac.zip](https://github.com/AkilaShashimantha/focusnotes-releases/releases/download/v1.1.0/FocusNotes-1.1.0-arm64-mac.zip)
 
 > **System Requirement:** macOS 14.2 or later on Apple Silicon (M1 / M2 / M3 / M4).
 

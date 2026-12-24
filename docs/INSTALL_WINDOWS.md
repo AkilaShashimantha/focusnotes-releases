@@ -1,9 +1,9 @@
 # FocusNotes — Windows Installation Guide (`x64`)
 
 ## 1. Download
-Download either package from [GitHub Releases](https://github.com/AkilaShashimantha/focusnotes-releases/releases/tag/v1.0.0):
-- **Recommended (Setup Wizard):** [FocusNotes-Setup-1.0.0-x64.exe](https://github.com/AkilaShashimantha/focusnotes-releases/releases/download/v1.0.0/FocusNotes-Setup-1.0.0-x64.exe)
-- **Portable (no install needed):** [FocusNotes-Portable-1.0.0-x64.exe](https://github.com/AkilaShashimantha/focusnotes-releases/releases/download/v1.0.0/FocusNotes-Portable-1.0.0-x64.exe)
+Download either package from [GitHub Releases](https://github.com/AkilaShashimantha/focusnotes-releases/releases/tag/v1.1.0):
+- **Recommended (Setup Wizard):** [FocusNotes-Setup-1.1.0-x64.exe](https://github.com/AkilaShashimantha/focusnotes-releases/releases/download/v1.1.0/FocusNotes-Setup-1.1.0-x64.exe)
+- **Portable (no install needed):** [FocusNotes-Portable-1.1.0-x64.exe](https://github.com/AkilaShashimantha/focusnotes-releases/releases/download/v1.1.0/FocusNotes-Portable-1.1.0-x64.exe)
 
 > **System Requirement:** Windows 10 or Windows 11 (64-bit).
 

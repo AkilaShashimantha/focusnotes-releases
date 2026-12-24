@@ -16,21 +16,21 @@ Real-time confidential desktop assistant for live interviews and technical meeti
 
 ---
 
-## Downloads (v1.0.0)
+## Downloads (v1.1.0)
 
 Choose your operating system below and follow its dedicated setup guide.
 
 ### Windows (`x64`)
 | Package | File | Install Guide |
 | :--- | :--- | :--- |
-| Setup Installer (recommended) | [FocusNotes-Setup-1.0.0-x64.exe](https://github.com/AkilaShashimantha/focusnotes-releases/releases/download/v1.0.0/FocusNotes-Setup-1.0.0-x64.exe) | [Windows Installation Guide](./docs/INSTALL_WINDOWS.md) |
-| Portable (no install needed) | [FocusNotes-Portable-1.0.0-x64.exe](https://github.com/AkilaShashimantha/focusnotes-releases/releases/download/v1.0.0/FocusNotes-Portable-1.0.0-x64.exe) | [Windows Installation Guide](./docs/INSTALL_WINDOWS.md) |
+| Setup Installer (recommended) | [FocusNotes-Setup-1.1.0-x64.exe](https://github.com/AkilaShashimantha/focusnotes-releases/releases/download/v1.1.0/FocusNotes-Setup-1.1.0-x64.exe) | [Windows Installation Guide](./docs/INSTALL_WINDOWS.md) |
+| Portable (no install needed) | [FocusNotes-Portable-1.1.0-x64.exe](https://github.com/AkilaShashimantha/focusnotes-releases/releases/download/v1.1.0/FocusNotes-Portable-1.1.0-x64.exe) | [Windows Installation Guide](./docs/INSTALL_WINDOWS.md) |
 
 ### macOS (Apple Silicon `arm64`)
 | Package | File | Install Guide |
 | :--- | :--- | :--- |
-| DMG Installer (recommended) | [FocusNotes-1.0.0-arm64.dmg](https://github.com/AkilaShashimantha/focusnotes-releases/releases/download/v1.0.0/FocusNotes-1.0.0-arm64.dmg) | [macOS Installation Guide](./docs/INSTALL_MACOS.md) |
-| Portable ZIP Archive | [FocusNotes-1.0.0-arm64-mac.zip](https://github.com/AkilaShashimantha/focusnotes-releases/releases/download/v1.0.0/FocusNotes-1.0.0-arm64-mac.zip) | [macOS Installation Guide](./docs/INSTALL_MACOS.md) |
+| DMG Installer (recommended) | [FocusNotes-1.1.0-arm64.dmg](https://github.com/AkilaShashimantha/focusnotes-releases/releases/download/v1.1.0/FocusNotes-1.1.0-arm64.dmg) | [macOS Installation Guide](./docs/INSTALL_MACOS.md) |
+| Portable ZIP Archive | [FocusNotes-1.1.0-arm64-mac.zip](https://github.com/AkilaShashimantha/focusnotes-releases/releases/download/v1.1.0/FocusNotes-1.1.0-arm64-mac.zip) | [macOS Installation Guide](./docs/INSTALL_MACOS.md) |
 
 > Browse all releases: [GitHub Releases](https://github.com/AkilaShashimantha/focusnotes-releases/releases)
 
